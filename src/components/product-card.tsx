@@ -157,17 +157,17 @@ export function ProductCard({ product }: { product: Product }) {
         </div>
 
         {/* Price & Action Bottom */}
-        <div className="p-3 pt-0 sm:p-4 sm:pt-0">
-          <div className="flex items-center justify-between gap-2 border-t border-slate-100 pt-2.5">
-            <div className="min-w-0">
-              <span className="text-sm font-bold tracking-tight text-slate-900 sm:text-base">
+        <div className="p-2.5 pt-0 sm:p-4 sm:pt-0">
+          <div className="flex flex-wrap items-center justify-between gap-x-1.5 gap-y-2 border-t border-slate-100 pt-2.5">
+            <div className="shrink-0">
+              <span className="whitespace-nowrap text-[13px] font-extrabold tracking-tight text-slate-900 sm:text-base">
                 {formatCurrency(product.price)}
               </span>
             </div>
             <Button
               size="sm"
               variant="outline"
-              className={`h-8 rounded-full px-2.5 text-xs font-semibold transition sm:h-8.5 sm:px-3.5 cursor-pointer ${
+              className={`h-7 sm:h-8.5 shrink-0 rounded-full px-2 sm:px-3.5 text-[11px] sm:text-xs font-semibold transition cursor-pointer ${
                 hasOptions
                   ? "border-[#cc0000]/30 text-[#cc0000] bg-rose-50/50 hover:bg-[#cc0000] hover:text-white"
                   : "border-slate-200 text-slate-800 hover:border-[#cc0000] hover:text-[#cc0000] hover:bg-rose-50/30"
@@ -177,12 +177,12 @@ export function ProductCard({ product }: { product: Product }) {
             >
               {hasOptions ? (
                 <>
-                  <span className="text-[11px] sm:text-xs">Escolher</span>
-                  <ChevronRight className="h-3 w-3 ml-0.5" />
+                  <span>Escolher</span>
+                  <ChevronRight className="h-3 w-3 ml-0.5 shrink-0" />
                 </>
               ) : (
                 <>
-                  <Plus className="h-3.5 w-3.5 mr-0.5" />
+                  <Plus className="h-3 w-3 sm:h-3.5 sm:w-3.5 mr-0.5 shrink-0" />
                   <span>Adicionar</span>
                 </>
               )}

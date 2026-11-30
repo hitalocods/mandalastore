@@ -37,7 +37,7 @@ export const CATALOG_TOPICS: Record<CatalogTopicId, CatalogTopicConfig> = {
   },
   vestuario: {
     id: "vestuario",
-    title: "Vestuário Sagrado de Axé",
+    title: "Vestuário Sagrado",
     subtitle: "Roupas, guias, chapéus e acessórios",
     imageUrl: "/topics/vestuario.jpg",
     unitLabel: "peças",

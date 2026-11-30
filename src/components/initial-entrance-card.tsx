@@ -197,7 +197,7 @@ export function InitialEntranceCard({
               </div>
             </motion.button>
 
-            {/* Card 2: Vestuário Sagrado de Axé */}
+            {/* Card 2: Vestuário Sagrado */}
             <motion.button
               whileHover={{ scale: 1.012, y: -1.5 }}
               whileTap={{ scale: 0.988 }}
@@ -206,11 +206,11 @@ export function InitialEntranceCard({
             >
               <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
                 {/* Ícone em linha dourada: Vestuário / Camiseta */}
-                <TopicThumb src="/topics/vestuario.jpg" alt="Vestuário Sagrado de Axé" />
+                <TopicThumb src="/topics/vestuario.jpg" alt="Vestuário Sagrado" />
                 <div className="min-w-0">
                   <div className="flex items-center gap-2 flex-wrap">
                     <span className="font-cinzel text-sm sm:text-base font-bold text-[#fff3dc] group-hover:text-[var(--gold-light)] transition-colors">
-                      Vestuário Sagrado de Axé
+                      Vestuário Sagrado
                     </span>
                     {/* Contador em pílula discreta */}
                     <span className="rounded-full border border-[var(--gold)]/35 bg-[var(--gold)]/15 px-2 py-0.5 text-[10px] font-medium text-[#fff3dc] tracking-wide uppercase">

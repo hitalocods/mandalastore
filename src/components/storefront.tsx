@@ -160,7 +160,7 @@ export function Storefront({
               <span className="h-1.5 w-1.5 rounded-full animate-pulse bg-[var(--red)]" />
               <p className="text-[11px] uppercase tracking-[0.22em] font-semibold text-foreground/75 sm:text-xs">
                 {currentMode === "roupas" || currentMode === "vestuario"
-                  ? "Vestuário Sagrado de Axé & Acessórios"
+                  ? "Vestuário Sagrado & Acessórios"
                   : currentMode === "acessorios"
                   ? "Acessórios, Coroas & Bijuterias"
                   : currentMode === "imagens"
@@ -172,7 +172,7 @@ export function Storefront({
             </div>
             <h1 className="max-w-2xl bg-gradient-to-r from-[var(--red-bright)] via-[var(--red)] to-[var(--gold)] bg-clip-text text-4xl font-extrabold tracking-tight text-transparent sm:text-6xl lg:text-7xl font-cinzel">
               {currentMode === "roupas" || currentMode === "vestuario"
-                ? "Mandalla Axé"
+                ? "Mandalla Prime"
                 : currentMode === "acessorios"
                 ? "Mandalla Brilho"
                 : currentMode === "imagens"
@@ -378,7 +378,7 @@ export function Storefront({
                 {filteredProducts.length} itens encontrados em{" "}
                 <span className="font-semibold text-foreground">
                   {currentMode === "roupas" || currentMode === "vestuario"
-                    ? "Vestuário Sagrado de Axé"
+                    ? "Vestuário Sagrado"
                     : currentMode === "acessorios"
                     ? "Acessórios"
                     : currentMode === "imagens"
