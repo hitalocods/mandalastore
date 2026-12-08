@@ -291,17 +291,17 @@ export function InitialEntranceCard({
             </motion.button>
           </div>
 
-          {/* Botão Secundário: Ver todo o catálogo completo (com contorno dourado) */}
-          <div className="mt-4 pt-4 border-t border-[var(--gold)]/25 relative z-10">
+          {/* Botão em Destaque: Ver todo o catálogo completo */}
+          <div className="mt-5 pt-4 border-t border-[var(--gold)]/35 relative z-10">
             <motion.button
-              whileHover={{ scale: 1.01 }}
-              whileTap={{ scale: 0.99 }}
+              whileHover={{ scale: 1.015, y: -1 }}
+              whileTap={{ scale: 0.985 }}
               onClick={() => onSelectMode("all")}
-              className="group w-full py-2.5 sm:py-3 px-4 rounded-xl border border-[var(--gold)]/45 hover:border-[var(--gold-light)]/85 bg-[var(--gold)]/[0.06] hover:bg-[var(--gold)]/[0.14] text-xs sm:text-[13px] font-medium tracking-wide text-[#fff3dc] transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer shadow-sm hover:shadow-[0_0_20px_rgba(201,162,39,0.2)]"
+              className="group w-full py-3.5 sm:py-4 px-5 rounded-2xl border border-[#fff3dc]/70 bg-gradient-to-r from-[#f3d27a] via-[var(--gold)] to-[#b88917] hover:brightness-110 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#3b0000] transition-all duration-300 flex items-center justify-center gap-2.5 cursor-pointer shadow-[0_10px_28px_rgba(201,162,39,0.45),0_0_18px_rgba(243,210,122,0.3)] hover:shadow-[0_12px_32px_rgba(243,210,122,0.6)]"
             >
-              <Compass className="h-4 w-4 text-[var(--gold)] group-hover:text-[var(--gold-light)] transition-transform duration-500 group-hover:rotate-45" />
+              <Compass className="h-4 w-4 sm:h-5 sm:w-5 text-[#4a0000] transition-transform duration-500 group-hover:rotate-45 shrink-0" />
               <span className="font-cinzel tracking-wider">Ver todo o catálogo completo</span>
-              <ArrowRight className="h-3.5 w-3.5 text-[var(--gold)]/80 group-hover:text-[var(--gold-light)] group-hover:translate-x-1 transition-all" />
+              <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5 text-[#4a0000] group-hover:translate-x-1 transition-transform shrink-0" />
             </motion.button>
           </div>
         </div>

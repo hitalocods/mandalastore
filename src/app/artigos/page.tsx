@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Mandalla Artigos & Tradição | Artigos Religiosos e Variedades",
+  title: "Mandalla Prime | Artigos Religiosos e Variedades",
   description: "Imagens, guias, taças, charutos, cachimbos e artigos consagrados Mandalla Prime.",
 };
 

@@ -171,15 +171,7 @@ export function Storefront({
               </p>
             </div>
             <h1 className="max-w-2xl bg-gradient-to-r from-[var(--red-bright)] via-[var(--red)] to-[var(--gold)] bg-clip-text text-4xl font-extrabold tracking-tight text-transparent sm:text-6xl lg:text-7xl font-cinzel">
-              {currentMode === "roupas" || currentMode === "vestuario"
-                ? "Mandalla Prime"
-                : currentMode === "acessorios"
-                ? "Mandalla Brilho"
-                : currentMode === "imagens"
-                ? "Mandalla Sagrada"
-                : currentMode === "produtos"
-                ? "Mandalla Tradição"
-                : "Mandalla Prime"}
+              Mandalla Prime
             </h1>
             <p className="mt-3.5 max-w-lg text-sm leading-relaxed text-muted-foreground sm:mt-4 sm:text-base sm:leading-7">
               {currentMode === "roupas" || currentMode === "vestuario"

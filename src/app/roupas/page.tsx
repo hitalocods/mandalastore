@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Mandalla Moda & Roupas | Coleção Exclusiva",
+  title: "Mandalla Prime | Vestuário e Coleção Exclusiva",
   description: "Roupas femininas e masculinas, conjuntos, batas, saias e vestuário Mandalla Prime.",
 };
 
